@@ -690,3 +690,13 @@ a seguir o GovBR-DS.
 Ele não substitui a documentação oficial e não implica homologação,
 certificação ou aprovação pelo SERPRO, Governo Federal ou mantenedores do
 GovBR-DS.
+
+## Licença
+
+O conteúdo original deste projeto é distribuído sob a licença MIT.
+
+Materiais sincronizados ou derivados de fontes oficiais do GovBR-DS
+permanecem sujeitos às respectivas licenças de origem.
+
+Este projeto é comunitário e não representa oficialmente o SERPRO,
+o Governo Federal ou a equipe responsável pelo GovBR-DS.
