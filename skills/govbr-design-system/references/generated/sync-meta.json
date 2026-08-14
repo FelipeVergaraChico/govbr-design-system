@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-08-14T19:19:52.539Z",
+  "channel": "stable",
+  "version": null,
+  "sources": {
+    "llms": "https://webcomponent-ds.estaleiro.serpro.gov.br/llms.txt",
+    "llmsFull": "https://webcomponent-ds.estaleiro.serpro.gov.br/llms-full.txt",
+    "designSystem": "https://www.gov.br/ds",
+    "accessibility": "https://www.gov.br/ds/acessibilidade",
+    "components": "https://www.gov.br/ds/components/visao-geral",
+    "development": "https://www.gov.br/ds/como-comecar/fluxo-dev"
+  }
+}

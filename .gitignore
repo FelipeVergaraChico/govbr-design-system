@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+.DS_Store
+*.log
+
+# Eval results
+evals/results/
+
+# Temporary files
+tmp/
+.temp/

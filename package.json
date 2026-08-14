@@ -1,0 +1,10 @@
+{
+  "name": "govbr-design-system-agent-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync:govbr": "node scripts/sync-govbr-docs.mjs",
+    "sync:govbr:next": "GOVBR_DOCS_CHANNEL=next node scripts/sync-govbr-docs.mjs"
+  }
+}
