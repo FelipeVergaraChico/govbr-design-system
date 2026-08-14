@@ -118,7 +118,7 @@ Agent Steering & Skills
 Use a URL apontando diretamente para a pasta da skill:
 
 ```text
-https://github.com/FelipeVergaraChico/govbr-ds-agent-skill/tree/main/skills/govbr-design-system
+https://github.com/FelipeVergaraChico/govbr-ds-agent-skill/tree/master/skills/govbr-design-system
 ```
 
 A pasta precisa conter:
