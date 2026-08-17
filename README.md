@@ -66,7 +66,8 @@ a tarefa estiver relacionada ao GovBR-DS.
 ## Usando Skills CLI
 
 ```bash
-npx skills add https://github.com/FelipeVergaraChico/govbr-ds-agent-skill --skill govbr-design-system
+npx skills add FelipeVergaraChico/govbr-design-system \
+  --skill govbr-design-system
 ```
 
 ## Instalação manual no projeto
