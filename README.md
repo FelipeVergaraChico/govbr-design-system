@@ -53,7 +53,7 @@ problemas.
 A maneira mais simples para agentes suportados pelo Skills CLI é:
 
 ```bash
-npx skills add https://github.com/FelipeVergaraChico/govbr-ds-agent-skill --skill govbr-design-system
+npx skills add FelipeVergaraChico/govbr-design-system --skill govbr-design-system
 ```
 
 Depois da instalação, o agente poderá ativar a skill automaticamente quando
