@@ -23,6 +23,11 @@ O objetivo é permitir que agentes como **Codex**, **Kiro** e outros clientes
 compatíveis com o padrão aberto **Agent Skills** entendam como trabalhar com
 GovBR-DS sem depender apenas do conhecimento interno do modelo.
 
+A skill pode trabalhar em conjunto com o servidor MCP
+[`govbr-ds-mcp`](https://www.npmjs.com/package/govbr-ds-mcp), que fornece busca,
+documentação de componentes, Resources e orientações de acessibilidade
+sincronizadas.
+
 > Este é um projeto comunitário e não oficial.
 > Não representa oficialmente o SERPRO, o Governo Federal ou a equipe
 > responsável pelo GovBR-DS.
@@ -58,6 +63,28 @@ npx skills add FelipeVergaraChico/govbr-design-system --skill govbr-design-syste
 
 Depois da instalação, o agente poderá ativar a skill automaticamente quando
 a tarefa estiver relacionada ao GovBR-DS.
+
+## Integração recomendada com o GovBR-DS MCP
+
+Para dar à skill acesso à documentação oficial sincronizada, configure no seu
+cliente MCP o comando:
+
+```bash
+npx -y govbr-ds-mcp
+```
+
+Com o MCP conectado, a skill orienta o agente a usar:
+
+- `list_components` para descobrir componentes disponíveis;
+- `search_docs` para localizar orientações específicas;
+- `get_component` para consultar a documentação estruturada completa;
+- Resources de componente e acessibilidade para obter Markdown completo;
+- Prompts MCP para implementação e revisão fundamentadas na documentação.
+
+Consulte o
+[`README do govbr-ds-mcp`](https://github.com/FelipeVergaraChico/govbr-ds-mcp#readme)
+para configurar Claude, Codex e Kiro. O MCP é recomendado, mas continua
+opcional: sem ele, a skill usa suas referências locais e fontes oficiais.
 
 ---
 
@@ -214,6 +241,7 @@ Quando ativada, ela orienta o agente a:
 8. respeitar padrões específicos de React, Angular ou Vue
 9. considerar SSR quando necessário
 10. revisar o resultado final
+11. quando disponível, usar o MCP GovBR-DS como acesso local à documentação
 
 ---
 
@@ -253,7 +281,7 @@ A skill não:
                                   angular.md
                        │
                        ▼
-              documentação gerada
+        MCP e documentação gerada
                        │
                        ▼
                   GovBR-DS
@@ -296,6 +324,7 @@ govbr-ds-agent-skill/
         ├── SKILL.md
         │
         └── references/
+            ├── mcp.md
             ├── source-of-truth.md
             ├── principles.md
             ├── accessibility.md
@@ -569,21 +598,18 @@ references/
 
 ## MCP opcional
 
-No futuro, um MCP pode ser adicionado para oferecer:
+O pacote publicado `govbr-ds-mcp` complementa a skill com:
 
 ```text
-search_govbr_docs()
-
-get_govbr_component()
-
-get_govbr_component_api()
-
-get_govbr_example()
-
-get_govbr_accessibility()
+list_components
+get_component
+search_docs
+Resources de componentes e acessibilidade
+Prompts de implementação e revisão
 ```
 
-Mas o MCP não deve ser requisito para utilizar a skill.
+O MCP é a forma preferencial de consultar a documentação sincronizada quando
+estiver conectado, mas não é requisito para utilizar a skill.
 
 Isso mantém a instalação simples e portátil.
 
@@ -648,6 +674,7 @@ AGENTS.md
 
 ## v0.2
 
+- [x] integração opcional com o `govbr-ds-mcp`
 - [ ] geração estruturada de referências por componente
 - [ ] Custom Elements Manifest
 - [ ] execução automática dos evals
@@ -657,7 +684,6 @@ AGENTS.md
 
 ## Futuro
 
-- [ ] MCP GovBR-DS opcional
 - [ ] consulta de componentes em tempo real
 - [ ] validação visual
 - [ ] integração com navegador

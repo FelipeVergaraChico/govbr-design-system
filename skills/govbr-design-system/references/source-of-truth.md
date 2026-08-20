@@ -5,6 +5,11 @@ following order.
 
 ## Design and UX
 
+When connected, use the `govbr-ds` MCP server as the preferred local interface
+to the synchronized official component documentation. It provides focused
+search, complete component documents, and component-specific accessibility
+guidance without runtime HTTP requests.
+
 Official Padrão Digital de Governo:
 
 https://www.gov.br/ds
@@ -47,8 +52,14 @@ When there is a conflict:
 
 1. Current project version takes precedence for API compatibility.
 2. Official GovBR-DS defines design and UX.
-3. Official WBC documentation defines Web Component implementation.
-4. Bundled generated references are fallback documentation.
+3. The MCP is the preferred local access path for the official component
+   documentation it has synchronized.
+4. Official WBC documentation defines Web Component implementation.
+5. Bundled generated references are fallback documentation.
+
+The MCP is a synchronized snapshot. If freshness or version alignment is in
+doubt, compare its source metadata with the project version and current official
+documentation.
 
 Never invent undocumented APIs.
 

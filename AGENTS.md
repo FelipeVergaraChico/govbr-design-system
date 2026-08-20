@@ -47,6 +47,7 @@ govbr-ds-agent-skill/
     └── govbr-design-system/
         ├── SKILL.md
         └── references/
+            ├── mcp.md
             ├── source-of-truth.md
             ├── principles.md
             ├── accessibility.md

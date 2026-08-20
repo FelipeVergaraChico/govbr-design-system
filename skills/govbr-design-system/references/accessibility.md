@@ -4,6 +4,16 @@ Accessibility is a mandatory requirement.
 
 Never treat accessibility as optional polish.
 
+When the `govbr-ds` MCP server is available, consult
+`govbr-ds://components/{slug}/accessibility` or search with `search_docs` and a
+component filter before making component-specific accessibility claims. For a
+code review workflow, use `check_govbr_accessibility` when MCP Prompts are
+available.
+
+Not every component has a dedicated accessibility document. If none is
+available, apply the general rules below and state the documentation limitation
+instead of inventing component-specific requirements.
+
 ## General rules
 
 Interfaces must be usable with:

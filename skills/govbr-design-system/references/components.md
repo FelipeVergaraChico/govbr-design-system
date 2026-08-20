@@ -20,6 +20,15 @@ Determine:
 4. Its accessibility requirements.
 5. Its documented technical API.
 
+When the `govbr-ds` MCP server is available:
+
+1. Use `list_components` when the component name is unknown.
+2. Use `search_docs` to locate relevant usage or behavior sections.
+3. Use `get_component` or `govbr-ds://components/{slug}` for the complete
+   synchronized component documentation.
+4. Use the component accessibility Resource when accessibility guidance is
+   needed.
+
 ## Before creating a custom component
 
 Search the official component catalog.
@@ -39,6 +48,9 @@ Never invent:
 - CSS Parts
 
 Verify them against the WBC documentation or generated references.
+
+Do not infer technical APIs solely from a conceptual component document returned
+by the MCP.
 
 ## Deprecated components
 

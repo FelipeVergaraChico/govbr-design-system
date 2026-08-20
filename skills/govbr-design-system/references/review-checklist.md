@@ -2,6 +2,12 @@
 
 Use this checklist when reviewing or completing a GovBR interface.
 
+When the `govbr-ds` MCP server is available, retrieve only the documentation for
+the component under review. Use `review_govbr_component` for general component
+review or `check_govbr_accessibility` for accessibility review when MCP Prompts
+are exposed by the client. Treat the returned documentation as evidence and
+separate confirmed issues from recommendations and unknowns.
+
 ## Design System
 
 - Is an official GovBR component available for this UI?
